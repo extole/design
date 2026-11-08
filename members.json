@@ -1,0 +1,68 @@
+{
+  "$description": "The members of the Extole design family. One entry per channel system. 'tokens', 'guidance' and 'skill' are paths inside 'repo'; null means that part does not exist yet.",
+  "core": {
+    "repo": "extole/design",
+    "tokens": "core/tokens.json",
+    "guidance": "core/README.md",
+    "skill": null,
+    "owner": null,
+    "status": "draft"
+  },
+  "members": [
+    {
+      "id": "decks",
+      "channel": "Presentations: client reviews, pitches, internal updates",
+      "repo": "extole/design",
+      "tokens": "members/decks/tokens.json",
+      "guidance": "members/decks/guidance.md",
+      "rubric": "members/decks/rubric.md",
+      "skill": ".agents/skills/extole-decks/SKILL.md",
+      "owner": null,
+      "status": "draft"
+    },
+    {
+      "id": "platform",
+      "channel": "my.extole.com",
+      "repo": "extole/showtime",
+      "tokens": "scss/theme-tokens.scss",
+      "guidance": "src/design-system/README.md",
+      "rubric": null,
+      "skill": ".agents/skills/design-system-lookup/SKILL.md",
+      "owner": null,
+      "status": "live, not on the template"
+    },
+    {
+      "id": "marketing",
+      "channel": "www.extole.com",
+      "repo": "extole/extole-com",
+      "tokens": "src/styles/global.css",
+      "guidance": "src/data/site-architecture.yaml",
+      "rubric": null,
+      "skill": null,
+      "owner": "pdavidsonExtole",
+      "status": "live, not on the template"
+    },
+    {
+      "id": "docs",
+      "channel": "docs.extole.com",
+      "repo": "extole/product-docs",
+      "tokens": null,
+      "guidance": null,
+      "rubric": null,
+      "skill": null,
+      "owner": null,
+      "status": "not started"
+    },
+    {
+      "id": "creatives",
+      "channel": "Consumer program creatives",
+      "repo": "extole/creative",
+      "tokens": ".agents/skills/consumer-experience-design/references/design-tokens.json",
+      "guidance": ".agents/skills/consumer-experience-design/SKILL.md",
+      "rubric": null,
+      "skill": ".agents/skills/consumer-experience-design/SKILL.md",
+      "owner": null,
+      "status": "in flight on the consumer-design-tokens branch (creative#3517)"
+    }
+  ]
+}
