@@ -4,6 +4,9 @@ The home of Extole's family of design systems: the small **shared core** every c
 the **member template** every channel system follows, the index of members, and the systems that
 have no other home. **Decks** is the first member built here.
 
+How it all works as one system, with diagrams and the procedures for using, changing, approving and
+adding to it: [`docs/runbooks/design-family.md`](docs/runbooks/design-family.md).
+
 ## The family
 
 Each channel has its own system, owned by the team that owns the channel and kept next to the work it

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920">
+<style>
+text { font-family: Poppins, ui-sans-serif, system-ui, sans-serif; fill: #383848; }
+.kicker { font-size: 14px; font-weight: 600; letter-spacing: 2px; fill: #6B6B78; }
+.headline { font-size: 34px; font-weight: 600; }
+.h { font-size: 20px; font-weight: 600; }
+.who { font-size: 14px; font-weight: 500; }
+.body { font-size: 14px; fill: #6B6B78; }
+.small { font-size: 13px; fill: #6B6B78; }
+.source { font-size: 12px; fill: #6B6B78; }
+</style>
+<rect width="1600" height="920" fill="#FAF9F7"/>
+<text class="kicker" x="100" y="70">HOW PEOPLE AND AI REACH IT</text>
+<text class="headline" x="100" y="115">One source, four doors.</text>
+<rect x="100" y="170" width="330" height="640" rx="14" fill="#FFFFFF" stroke="#E00049" stroke-width="3"/>
+<text class="h" x="130" y="214" text-anchor="start" style="font-size:22px">One source</text>
+<text class="body" x="130" y="244" text-anchor="start">each member's four parts,</text>
+<text class="body" x="130" y="266" text-anchor="start">kept in the member's own repo</text>
+<rect x="130" y="300" width="270" height="40" rx="10" fill="#F3F2F0"/>
+<text class="who" x="148" y="326" text-anchor="start">Tokens</text>
+<rect x="130" y="352" width="270" height="40" rx="10" fill="#F3F2F0"/>
+<text class="who" x="148" y="378" text-anchor="start">Building blocks</text>
+<rect x="130" y="404" width="270" height="40" rx="10" fill="#F3F2F0"/>
+<text class="who" x="148" y="430" text-anchor="start">Guidance + taste rubric</text>
+<rect x="130" y="456" width="270" height="40" rx="10" fill="#F3F2F0"/>
+<text class="who" x="148" y="482" text-anchor="start">AI skill</text>
+<text class="small" x="130" y="548" text-anchor="start" style="font-weight:600">Repos today</text>
+<text class="small" x="130" y="576" text-anchor="start">extole/showtime</text>
+<text class="small" x="130" y="602" text-anchor="start">extole/extole-com</text>
+<text class="small" x="130" y="628" text-anchor="start">extole/product-docs</text>
+<text class="small" x="130" y="654" text-anchor="start">extole/creative</text>
+<text class="small" x="130" y="680" text-anchor="start">extole/design</text>
+<text class="small" x="130" y="790" text-anchor="start">members.json lists them all</text>
+<path d="M430 240 H512" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M502 234 L512 240 L502 246" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<rect x="520" y="170" width="580" height="140" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="548" y="210" text-anchor="start">Live reference pages</text>
+<rect x="1022" y="190" width="54" height="26" rx="13" fill="#383848"/>
+<text x="1049.0" y="208" text-anchor="middle" style="font-size:12px;font-weight:600;fill:#FFFFFF">live</text>
+<text class="body" x="548" y="246" text-anchor="start">Labs Design System, Site Architecture, docs.extole.com.</text>
+<text class="body" x="548" y="270" text-anchor="start">The extole/design README links every one of them.</text>
+<path d="M1100 240 H1192" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1182 234 L1192 240 L1182 246" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<rect x="1200" y="170" width="300" height="140" rx="14" fill="#F3F2F0" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="1226" y="230" text-anchor="start" style="font-size:18px">Teammates</text>
+<text class="small" x="1226" y="258" text-anchor="start">designers, PMs, marketers, CSMs</text>
+<path d="M430 407 H512" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M502 401 L512 407 L502 413" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<rect x="520" y="337" width="580" height="140" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="548" y="377" text-anchor="start">Design-tool packages</text>
+<rect x="950" y="357" width="126" height="26" rx="13" fill="#F3F2F0"/>
+<text x="1013.0" y="375" text-anchor="middle" style="font-size:12px;font-weight:600;fill:#383848">my.extole only</text>
+<text class="body" x="548" y="413" text-anchor="start">Labs Design System › Export downloads zips for Claude</text>
+<text class="body" x="548" y="437" text-anchor="start">Design, Figma and Lovable, built from designTokens.ts.</text>
+<path d="M1100 407 H1192" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1182 401 L1192 407 L1182 413" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<rect x="1200" y="337" width="300" height="140" rx="14" fill="#F3F2F0" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="1226" y="397" text-anchor="start" style="font-size:18px">Design tools</text>
+<text class="small" x="1226" y="425" text-anchor="start">Claude Design, Figma, Lovable</text>
+<path d="M430 574 H512" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M502 568 L512 574 L502 580" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<rect x="520" y="504" width="580" height="140" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="548" y="544" text-anchor="start">Repo skills</text>
+<rect x="1022" y="524" width="54" height="26" rx="13" fill="#383848"/>
+<text x="1049.0" y="542" text-anchor="middle" style="font-size:12px;font-weight:600;fill:#FFFFFF">live</text>
+<text class="body" x="548" y="580" text-anchor="start">e-fetch clones each repo into tech's code/, and</text>
+<text class="body" x="548" y="604" text-anchor="start">e-agent-skills-sync links its skills as zz--&lt;repo&gt;--&lt;skill&gt;.</text>
+<path d="M1100 574 H1192" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1182 568 L1192 574 L1182 580" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<rect x="1200" y="504" width="300" height="140" rx="14" fill="#F3F2F0" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="1226" y="564" text-anchor="start" style="font-size:18px">Engineers' AI</text>
+<text class="small" x="1226" y="592" text-anchor="start">Claude Code, Cursor, Ada</text>
+<path d="M430 741 H512" stroke="#9A9AA6" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+<path d="M502 735 L512 741 L502 747" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<rect x="520" y="671" width="580" height="140" rx="14" fill="#FFFFFF" stroke="#383848" stroke-width="2" stroke-dasharray="8 6"/>
+<text class="h" x="548" y="711" text-anchor="start">Extole assistant catalog</text>
+<rect x="1000" y="691" width="76" height="26" rx="13" fill="#F3F2F0"/>
+<text x="1038.0" y="709" text-anchor="middle" style="font-size:12px;font-weight:600;fill:#383848">planned</text>
+<text class="body" x="548" y="747" text-anchor="start">Skills the assistant loads in chat, Slack and MCP.</text>
+<text class="body" x="548" y="771" text-anchor="start">Plan: Design - Skills Repository (Confluence). Not built.</text>
+<path d="M1100 741 H1192" stroke="#9A9AA6" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+<path d="M1182 735 L1192 741 L1182 747" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<rect x="1200" y="671" width="300" height="140" rx="14" fill="#FAF9F7" stroke="#383848" stroke-width="2" stroke-dasharray="8 6"/>
+<text class="h" x="1226" y="731" text-anchor="start" style="font-size:18px">Everyone else's AI</text>
+<text class="small" x="1226" y="759" text-anchor="start">the Extole assistant</text>
+<text class="source" x="100" y="880" text-anchor="start">Source: extole/design README.md, showtime#6121 (the export), tech bin/e-agent-skills-sync, read 2026-11-09. Dashed means planned, not built.</text>
+</svg>

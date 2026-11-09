@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<style>
+text { font-family: Poppins, ui-sans-serif, system-ui, sans-serif; fill: #383848; }
+.kicker { font-size: 14px; font-weight: 600; letter-spacing: 2px; fill: #6B6B78; }
+.headline { font-size: 34px; font-weight: 600; }
+.h { font-size: 20px; font-weight: 600; }
+.who { font-size: 14px; font-weight: 500; }
+.body { font-size: 14px; fill: #6B6B78; }
+.small { font-size: 13px; fill: #6B6B78; }
+.source { font-size: 12px; fill: #6B6B78; }
+</style>
+<rect width="1600" height="900" fill="#FAF9F7"/>
+<text class="kicker" x="100" y="70">HOW WE KNOW A MEMBER WORKS</text>
+<text class="headline" x="100" y="115">A teammate and an AI each make one artifact. Both must pass, blind.</text>
+<rect x="100" y="330" width="250" height="160" rx="14" fill="#F3F2F0" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="126" y="374" text-anchor="start">Brief</text>
+<text class="body" x="126" y="406" text-anchor="start">one representative</text>
+<text class="body" x="126" y="428" text-anchor="start">artifact for the channel:</text>
+<text class="body" x="126" y="450" text-anchor="start">a screen, a page, a deck</text>
+<rect x="450" y="190" width="320" height="160" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="476" y="234" text-anchor="start">A teammate</text>
+<text class="body" x="476" y="266" text-anchor="start">who did not write the member,</text>
+<text class="body" x="476" y="288" text-anchor="start">using its guidance and</text>
+<text class="body" x="476" y="310" text-anchor="start">building blocks</text>
+<rect x="450" y="470" width="320" height="160" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="476" y="514" text-anchor="start">An AI assistant</text>
+<text class="body" x="476" y="546" text-anchor="start">using only the member's</text>
+<text class="body" x="476" y="568" text-anchor="start">AI skill and what it</text>
+<text class="body" x="476" y="590" text-anchor="start">points at</text>
+<path d="M350 410 H400 V270 H442" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M432 264 L442 270 L432 276" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M400 410 V550 H442" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M432 544 L442 550 L432 556" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<rect x="870" y="330" width="300" height="160" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="896" y="374" text-anchor="start">Blind review</text>
+<text class="body" x="896" y="406" text-anchor="start">score each criterion</text>
+<text class="body" x="896" y="428" text-anchor="start">0, 1 or 2 without knowing</text>
+<text class="body" x="896" y="450" text-anchor="start">who made it</text>
+<path d="M770 270 H820 V410 H862" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M852 404 L862 410 L852 416" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M770 550 H820 V410" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<rect x="1260" y="190" width="240" height="160" rx="14" fill="#FFFFFF" stroke="#E00049" stroke-width="3"/>
+<text class="h" x="1286" y="234" text-anchor="start">Both pass</text>
+<text class="body" x="1286" y="266" text-anchor="start">the member works,</text>
+<text class="body" x="1286" y="288" text-anchor="start">for people and</text>
+<text class="body" x="1286" y="310" text-anchor="start">for AI</text>
+<rect x="1260" y="470" width="240" height="160" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="1286" y="514" text-anchor="start">Either fails</text>
+<text class="body" x="1286" y="546" text-anchor="start">fix the system, not the</text>
+<text class="body" x="1286" y="568" text-anchor="start">artifact: guidance, skill,</text>
+<text class="body" x="1286" y="590" text-anchor="start">blocks or rubric</text>
+<path d="M1170 410 H1215 V270 H1252" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1242 264 L1252 270 L1242 276" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1215 410 V550 H1252" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1242 544 L1252 550 L1242 556" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1380 630 V700 H225 V498" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M219 508 L225 498 L231 508" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<text class="small" x="800" y="726" text-anchor="middle">then run it again</text>
+<text class="body" x="100" y="800" text-anchor="start" style="fill:#383848">Pass = the member's pass mark, and no criterion at 0. Proposed today: 12 of 16 on all four rubrics. Each owner sets the real one.</text>
+<text class="source" x="100" y="860" text-anchor="start">Source: extole/design template/README.md and the rubrics in members/decks, showtime#6144, extole-com#81 and product-docs#445, read 2026-11-09.</text>
+</svg>
