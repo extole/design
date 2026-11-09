@@ -10,15 +10,16 @@ Each channel has its own system, owned by the team that owns the channel and kep
 styles. The channels are allowed to differ. The shared core is the short list of things that should
 not.
 
-| Member | Channel | Lives in | Owner | Status |
-| --- | --- | --- | --- | --- |
-| Shared core | Logo, the red, ink, fonts, voice, footer text | this repo, [`core/`](core/) | to be named (Phase 0) | draft v0.1 |
-| Decks | Client reviews, pitches, internal updates | this repo, [`members/decks/`](members/decks/) | to be named (Phase 0) | draft v0.1 |
-| Platform UX/UI | my.extole.com | [`extole/showtime`](https://github.com/extole/showtime) `src/design-system/` | none in CODEOWNERS | live, not yet on the template |
-| Marketing | www.extole.com | [`extole/extole-com`](https://github.com/extole/extole-com) | @pdavidsonExtole (CODEOWNERS) | live, not yet on the template |
-| Documentation | docs.extole.com | [`extole/product-docs`](https://github.com/extole/product-docs) | @ekthayer for content; theme CSS has none | no visual rules yet |
-| Consumer creatives | Offers, emails, microsites, reward banks | [`extole/creative`](https://github.com/extole/creative) | @kwburgess @dixismda (CODEOWNERS) | tokens in open creative#3517 |
+| Member | Channel | People read | Tokens | Rubric | AI skill | Owner | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Platform UX/UI | my.extole.com | [Labs Design System](https://my.extole.com/labs/design-system) | [`designTokens.ts`](https://github.com/extole/showtime/blob/master/src/design-system/foundations/designTokens.ts); DTCG files in [showtime#5576](https://github.com/extole/showtime/pull/5576) | `ux/design-rubric.md`, in [showtime#6144](https://github.com/extole/showtime/pull/6144) | [`design-system-lookup`](https://github.com/extole/showtime/blob/master/.agents/skills/design-system-lookup/SKILL.md), [`design-system-authoring`](https://github.com/extole/showtime/blob/master/.agents/skills/design-system-authoring/SKILL.md) | none in CODEOWNERS | live |
+| Marketing | www.extole.com | [Site Architecture](https://www.extole.com/site-architecture/) | [`global.css`](https://github.com/extole/extole-com/blob/main/src/styles/global.css) `@theme` | `docs/design-rubric.md`, in [extole-com#81](https://github.com/extole/extole-com/pull/81) | `marketing-site-design`, in [extole-com#81](https://github.com/extole/extole-com/pull/81) | @pdavidsonExtole (CODEOWNERS) | live |
+| Documentation | docs.extole.com | [docs.extole.com](https://docs.extole.com) | none yet; hard-coded in [`public/style.css`](https://github.com/extole/product-docs/blob/main/public/style.css) and [`style.css`](https://github.com/extole/product-docs/blob/main/style.css) | in the skill, in [product-docs#445](https://github.com/extole/product-docs/pull/445) | `docs-site-design`, in [product-docs#445](https://github.com/extole/product-docs/pull/445) | @ekthayer for content; the stylesheets have none | live |
+| Shared core | Logo, the red, ink, fonts, voice, footer text | [`core/`](core/) | [`core/tokens.json`](core/tokens.json) | none | none | to be named | draft v0.1; next |
+| Decks | Client reviews, pitches, internal updates | [`members/decks/`](members/decks/) | [`members/decks/tokens.json`](members/decks/tokens.json) | [`rubric.md`](members/decks/rubric.md) | [`extole-decks`](.agents/skills/extole-decks/SKILL.md) | to be named | draft v0.1; after the core |
+| Consumer creatives | Offers, emails, microsites, reward banks | not yet | in open [creative#3517](https://github.com/extole/creative/pull/3517) | none | in creative#3517 | @kwburgess @dixismda (CODEOWNERS) | in flight |
 
+The order is the plan: the three live members first, then the core they share, then decks.
 [`members.json`](members.json) is the same list in a form tools read.
 
 ## Every member has the same four parts
