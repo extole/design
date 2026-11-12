@@ -1,12 +1,12 @@
 {
-  "$description": "The members of the Extole design family. One entry per channel system. 'tokens', 'guidance' and 'skill' are paths inside 'repo'; null means that part does not exist yet.",
+  "$description": "The members of the Extole design family. One entry per channel system. 'tokens', 'guidance', 'rubric' and 'skill' are paths inside 'repo'; null means that part does not exist yet. 'reference' is the live page people read, when there is one. 'pending' names the open pull request that adds a listed path, until it merges.",
   "core": {
     "repo": "extole/design",
     "tokens": "core/tokens.json",
     "guidance": "core/README.md",
     "skill": null,
     "owner": null,
-    "status": "draft"
+    "status": "draft; next after the three live members"
   },
   "members": [
     {
@@ -18,40 +18,50 @@
       "rubric": "members/decks/rubric.md",
       "skill": ".agents/skills/extole-decks/SKILL.md",
       "owner": null,
-      "status": "draft"
+      "status": "draft; after the core"
     },
     {
       "id": "platform",
       "channel": "my.extole.com",
       "repo": "extole/showtime",
-      "tokens": "scss/theme-tokens.scss",
+      "reference": "https://my.extole.com/labs/design-system",
+      "tokens": "src/design-system/foundations/designTokens.ts",
+      "tokens_next": {
+        "path": "tokens/semantic.tokens.json",
+        "pending": "https://github.com/extole/showtime/pull/5576"
+      },
       "guidance": "src/design-system/README.md",
-      "rubric": null,
+      "rubric": "ux/design-rubric.md",
       "skill": ".agents/skills/design-system-lookup/SKILL.md",
       "owner": null,
-      "status": "live, not on the template"
+      "status": "live",
+      "pending": "https://github.com/extole/showtime/pull/6144"
     },
     {
       "id": "marketing",
       "channel": "www.extole.com",
       "repo": "extole/extole-com",
+      "reference": "https://www.extole.com/site-architecture/",
       "tokens": "src/styles/global.css",
-      "guidance": "src/data/site-architecture.yaml",
-      "rubric": null,
-      "skill": null,
+      "guidance": "AGENTS.md",
+      "rubric": "docs/design-rubric.md",
+      "skill": ".agents/skills/marketing-site-design/SKILL.md",
       "owner": "pdavidsonExtole",
-      "status": "live, not on the template"
+      "status": "live",
+      "pending": "https://github.com/extole/extole-com/pull/81"
     },
     {
       "id": "docs",
       "channel": "docs.extole.com",
       "repo": "extole/product-docs",
-      "tokens": null,
-      "guidance": null,
-      "rubric": null,
-      "skill": null,
+      "reference": "https://docs.extole.com",
+      "tokens": "public/style.css",
+      "guidance": ".mintlify/AGENTS.md",
+      "rubric": ".agents/skills/docs-site-design/references/rubric.md",
+      "skill": ".agents/skills/docs-site-design/SKILL.md",
       "owner": null,
-      "status": "not started"
+      "status": "live; no visual tokens file yet",
+      "pending": "https://github.com/extole/product-docs/pull/445"
     },
     {
       "id": "creatives",

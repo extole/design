@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<style>
+text { font-family: Poppins, ui-sans-serif, system-ui, sans-serif; fill: #383848; }
+.kicker { font-size: 14px; font-weight: 600; letter-spacing: 2px; fill: #6B6B78; }
+.headline { font-size: 34px; font-weight: 600; }
+.h { font-size: 19px; font-weight: 600; }
+.site { font-size: 14px; fill: #6B6B78; }
+.repo { font-size: 13px; font-weight: 500; }
+.label { font-size: 15px; font-weight: 500; }
+.detail { font-size: 12px; fill: #6B6B78; }
+.small { font-size: 13px; fill: #6B6B78; }
+.source { font-size: 12px; fill: #6B6B78; }
+</style>
+<rect width="1600" height="1000" fill="#FAF9F7"/>
+<text class="kicker" x="100" y="70">THE FAMILY</text>
+<text class="headline" x="100" y="115">One small shared core. One system per channel, owned by its team.</text>
+<rect x="480" y="150" width="640" height="130" rx="14" fill="#FFFFFF" stroke="#E00049" stroke-width="3"/>
+<text class="h" x="510" y="192" style="font-size:22px">Shared core</text>
+<text class="small" x="1090" y="192" text-anchor="end">extole/design · core/</text>
+<rect x="510" y="222" width="77" height="32" rx="16" fill="#F3F2F0"/>
+<text x="548.5" y="243" text-anchor="middle" style="font-size:13px">The red</text>
+<rect x="597" y="222" width="46" height="32" rx="16" fill="#F3F2F0"/>
+<text x="620.0" y="243" text-anchor="middle" style="font-size:13px">Ink</text>
+<rect x="653" y="222" width="107" height="32" rx="16" fill="#F3F2F0"/>
+<text x="706.5" y="243" text-anchor="middle" style="font-size:13px">Backgrounds</text>
+<rect x="770" y="222" width="62" height="32" rx="16" fill="#F3F2F0"/>
+<text x="801.0" y="243" text-anchor="middle" style="font-size:13px">Fonts</text>
+<rect x="842" y="222" width="107" height="32" rx="16" fill="#F3F2F0"/>
+<text x="895.5" y="243" text-anchor="middle" style="font-size:13px">Footer text</text>
+<rect x="959" y="222" width="130" height="32" rx="16" fill="#F3F2F0"/>
+<text x="1024.0" y="243" text-anchor="middle" style="font-size:13px">Contrast floor</text>
+<path d="M800 280 V320 M230 320 H1370" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M230 320 V352" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M224 346 L230 356 L236 346" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M515 320 V352" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M509 346 L515 356 L521 346" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M800 320 V352" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M794 346 L800 356 L806 346" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1085 320 V352" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1079 346 L1085 356 L1091 346" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1370 320 V352" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<path d="M1364 346 L1370 356 L1376 346" stroke="#9A9AA6" stroke-width="2" fill="none"/>
+<text class="small" x="816" y="306">every member starts from the core, and may override it on the record</text>
+<rect x="100" y="360" width="260" height="400" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="122" y="402">Platform UX/UI</text>
+<text class="site" x="122" y="426">my.extole.com</text>
+<text class="repo" x="122" y="452">extole/showtime</text>
+<rect x="122" y="466" width="55" height="26" rx="13" fill="#383848"/>
+<text x="149.5" y="484" text-anchor="middle" style="font-size:12px;font-weight:600;fill:#FFFFFF">live</text>
+<path d="M122 510 H338" stroke="#F3F2F0" stroke-width="2"/>
+<circle cx="132" cy="537" r="8" fill="#383848"/>
+<text class="label" x="150" y="542">Tokens</text>
+<text class="detail" x="150" y="559">designTokens.ts</text>
+<circle cx="132" cy="581" r="8" fill="#383848"/>
+<text class="label" x="150" y="586">Building blocks</text>
+<text class="detail" x="150" y="603">Xtl component catalog</text>
+<circle cx="132" cy="625" r="8" fill="#383848"/>
+<text class="label" x="150" y="630">Guidance</text>
+<text class="detail" x="150" y="647">component READMEs</text>
+<circle cx="132" cy="669" r="7" fill="#C9C9D1" stroke="#383848" stroke-width="2" stroke-dasharray="3 2.5"/>
+<text class="label" x="150" y="674">Taste rubric</text>
+<text class="detail" x="150" y="691">showtime#6144</text>
+<circle cx="132" cy="713" r="8" fill="#383848"/>
+<text class="label" x="150" y="718">AI skill</text>
+<text class="detail" x="150" y="735">design-system-lookup</text>
+<rect x="385" y="360" width="260" height="400" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="407" y="402">Marketing</text>
+<text class="site" x="407" y="426">www.extole.com</text>
+<text class="repo" x="407" y="452">extole/extole-com</text>
+<rect x="407" y="466" width="55" height="26" rx="13" fill="#383848"/>
+<text x="434.5" y="484" text-anchor="middle" style="font-size:12px;font-weight:600;fill:#FFFFFF">live</text>
+<path d="M407 510 H623" stroke="#F3F2F0" stroke-width="2"/>
+<circle cx="417" cy="537" r="8" fill="#383848"/>
+<text class="label" x="435" y="542">Tokens</text>
+<text class="detail" x="435" y="559">global.css @theme</text>
+<circle cx="417" cy="581" r="8" fill="#383848"/>
+<text class="label" x="435" y="586">Building blocks</text>
+<text class="detail" x="435" y="603">Astro page blocks</text>
+<circle cx="417" cy="625" r="8" fill="#383848"/>
+<text class="label" x="435" y="630">Guidance</text>
+<text class="detail" x="435" y="647">AGENTS.md design rules</text>
+<circle cx="417" cy="669" r="7" fill="#C9C9D1" stroke="#383848" stroke-width="2" stroke-dasharray="3 2.5"/>
+<text class="label" x="435" y="674">Taste rubric</text>
+<text class="detail" x="435" y="691">extole-com#81</text>
+<circle cx="417" cy="713" r="7" fill="#C9C9D1" stroke="#383848" stroke-width="2" stroke-dasharray="3 2.5"/>
+<text class="label" x="435" y="718">AI skill</text>
+<text class="detail" x="435" y="735">extole-com#81</text>
+<rect x="670" y="360" width="260" height="400" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="692" y="402">Documentation</text>
+<text class="site" x="692" y="426">docs.extole.com</text>
+<text class="repo" x="692" y="452">extole/product-docs</text>
+<rect x="692" y="466" width="55" height="26" rx="13" fill="#383848"/>
+<text x="719.5" y="484" text-anchor="middle" style="font-size:12px;font-weight:600;fill:#FFFFFF">live</text>
+<path d="M692 510 H908" stroke="#F3F2F0" stroke-width="2"/>
+<circle cx="702" cy="537" r="7" fill="none" stroke="#9A9AA6" stroke-width="2"/>
+<text class="label" x="720" y="542">Tokens</text>
+<text class="detail" x="720" y="559">hard-coded in style.css</text>
+<circle cx="702" cy="581" r="8" fill="#383848"/>
+<text class="label" x="720" y="586">Building blocks</text>
+<text class="detail" x="720" y="603">docs.json theme, CSS</text>
+<circle cx="702" cy="625" r="8" fill="#383848"/>
+<text class="label" x="720" y="630">Guidance</text>
+<text class="detail" x="720" y="647">.mintlify/AGENTS.md</text>
+<circle cx="702" cy="669" r="7" fill="#C9C9D1" stroke="#383848" stroke-width="2" stroke-dasharray="3 2.5"/>
+<text class="label" x="720" y="674">Taste rubric</text>
+<text class="detail" x="720" y="691">product-docs#445</text>
+<circle cx="702" cy="713" r="7" fill="#C9C9D1" stroke="#383848" stroke-width="2" stroke-dasharray="3 2.5"/>
+<text class="label" x="720" y="718">AI skill</text>
+<text class="detail" x="720" y="735">product-docs#445</text>
+<rect x="955" y="360" width="260" height="400" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="977" y="402">Consumer creatives</text>
+<text class="site" x="977" y="426">offers, emails, microsites</text>
+<text class="repo" x="977" y="452">extole/creative</text>
+<rect x="977" y="466" width="92" height="26" rx="13" fill="#F3F2F0"/>
+<text x="1023.0" y="484" text-anchor="middle" style="font-size:12px;font-weight:600;fill:#383848">in flight</text>
+<path d="M977 510 H1193" stroke="#F3F2F0" stroke-width="2"/>
+<circle cx="987" cy="537" r="7" fill="#C9C9D1" stroke="#383848" stroke-width="2" stroke-dasharray="3 2.5"/>
+<text class="label" x="1005" y="542">Tokens</text>
+<text class="detail" x="1005" y="559">creative#3517</text>
+<circle cx="987" cy="581" r="8" fill="#383848"/>
+<text class="label" x="1005" y="586">Building blocks</text>
+<text class="detail" x="1005" y="603">components, themes</text>
+<circle cx="987" cy="625" r="7" fill="#C9C9D1" stroke="#383848" stroke-width="2" stroke-dasharray="3 2.5"/>
+<text class="label" x="1005" y="630">Guidance</text>
+<text class="detail" x="1005" y="647">creative#3517</text>
+<circle cx="987" cy="669" r="7" fill="none" stroke="#9A9AA6" stroke-width="2"/>
+<text class="label" x="1005" y="674">Taste rubric</text>
+<text class="detail" x="1005" y="691">not yet</text>
+<circle cx="987" cy="713" r="7" fill="#C9C9D1" stroke="#383848" stroke-width="2" stroke-dasharray="3 2.5"/>
+<text class="label" x="1005" y="718">AI skill</text>
+<text class="detail" x="1005" y="735">creative#3517</text>
+<rect x="1240" y="360" width="260" height="400" rx="14" fill="#FFFFFF" stroke="#C9C9D1" stroke-width="1.5"/>
+<text class="h" x="1262" y="402">Decks</text>
+<text class="site" x="1262" y="426">client reviews, pitches</text>
+<text class="repo" x="1262" y="452">extole/design</text>
+<rect x="1262" y="466" width="63" height="26" rx="13" fill="#F3F2F0"/>
+<text x="1293.5" y="484" text-anchor="middle" style="font-size:12px;font-weight:600;fill:#383848">draft</text>
+<path d="M1262 510 H1478" stroke="#F3F2F0" stroke-width="2"/>
+<circle cx="1272" cy="537" r="8" fill="#383848"/>
+<text class="label" x="1290" y="542">Tokens</text>
+<text class="detail" x="1290" y="559">members/decks, v0.1</text>
+<circle cx="1272" cy="581" r="7" fill="none" stroke="#9A9AA6" stroke-width="2"/>
+<text class="label" x="1290" y="586">Building blocks</text>
+<text class="detail" x="1290" y="603">no Slides master yet</text>
+<circle cx="1272" cy="625" r="8" fill="#383848"/>
+<text class="label" x="1290" y="630">Guidance</text>
+<text class="detail" x="1290" y="647">members/decks, v0.1</text>
+<circle cx="1272" cy="669" r="8" fill="#383848"/>
+<text class="label" x="1290" y="674">Taste rubric</text>
+<text class="detail" x="1290" y="691">members/decks, v0.1</text>
+<circle cx="1272" cy="713" r="8" fill="#383848"/>
+<text class="label" x="1290" y="718">AI skill</text>
+<text class="detail" x="1290" y="735">extole-decks</text>
+<rect x="100" y="790" width="1400" height="62" rx="12" fill="#F3F2F0"/>
+<text x="126" y="828" style="font-size:15px"><tspan style="font-weight:600">The index.</tspan>  extole/design keeps README.md for people and members.json for tools: one entry per member, pointing at its repo, never a copy of its tokens.</text>
+<circle cx="108" cy="895" r="8" fill="#383848"/>
+<text class="small" x="124" y="900">in place</text>
+<circle cx="231" cy="895" r="7" fill="#C9C9D1" stroke="#383848" stroke-width="2" stroke-dasharray="3 2.5"/>
+<text class="small" x="247" y="900">in an open pull request</text>
+<circle cx="465" cy="895" r="7" fill="none" stroke="#9A9AA6" stroke-width="2"/>
+<text class="small" x="481" y="900">not yet</text>
+<text class="source" x="100" y="950">Source: extole/design members.json and the open pull requests it names, read 2026-11-09.</text>
+</svg>
