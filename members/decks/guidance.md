@@ -1,10 +1,12 @@
 # Decks guidance
 
-Owner: unassigned (Phase 0). Version: 0.1.0.
+Owner: unassigned (Phase 0). Version: 0.2.0.
 
 The direction here is the **Brightspeed × Extole 2026 YTD Referral Review** (Google Slides, 17
 slides, 16:9). It is the strongest candidate for an approved direction, and it is not approved yet:
 every rule below is *observed* in that deck or *proposed* from it, as `tokens.json` records.
+Two later sources are proposed only: the type weights come from a second client review deck
+(December 2026), and the four QBR layouts and their charts from an Extole QBR deck.
 
 ## Audience and tasks
 
@@ -28,10 +30,15 @@ one with the most at stake.
    peer group.
 5. **A slide ends with what to do**, when there is something to do.
 
+*(Open, for the owner)* Does the red kicker count as the one red thing? The layout components
+drafted for the Slides master read principle 3 as the red kicker plus at most one red element in
+the evidence: a key number, a key card or the series the slide is about.
+
 ## Building blocks
 
 The Slides master is the main building block and does not exist yet; it is pilot deliverable 2.
-These are its layouts, each seen in the Brightspeed deck:
+These are its layouts. The first ten are seen in the Brightspeed deck; the four marked QBR, in an
+Extole QBR deck:
 
 | Layout | Use it for | Seen on |
 | --- | --- | --- |
@@ -45,6 +52,10 @@ These are its layouts, each seen in the Brightspeed deck:
 | Comparison table | Rows of peers, the client's own row last | "How Brightspeed's offer compares" |
 | Card grid | Three to six short labelled ideas: channels, offers, stages | "Where top programs promote", "Loyalty and offer management" |
 | Close | "Thank you" and questions | last slide |
+| Metric tiles *(proposed)* | Two to six metrics, each against its target, beside two or three sentences of commentary | QBR: key metrics |
+| Matrix table *(proposed)* | Rows against columns of short phrases, such as each program's advocate and friend reward; the client's own row in bold | QBR: reward matrix |
+| Scorecard *(proposed)* | Two to six graded areas, each with the metric behind its grade | QBR: scorecard |
+| Content *(proposed)* | The kicker, headline and footer around one or two charts | QBR: metric cards, top CTAs |
 
 *(proposed)* Put next steps, each with an owner, on the slide before the close. The Brightspeed
 deck carries its one "Recommended next step" inside the top-employees slide instead.
@@ -54,10 +65,15 @@ the right the source line on a data slide or "Extole confidential" on any other.
 
 ## Type, color, spacing
 
-- Poppins for everything, charts included. Regular for text, Bold for headlines and numbers.
+- *(proposed)* Poppins for text, charts included; Montserrat Light for headlines and key numbers.
+  Semibold for the kicker and column heads, Medium for card titles, Bold only for a key value in a
+  table or list.
 - Kicker in capitals, small, red. Headline under it, ink, sentence case.
+- *(proposed)* On title and divider slides the kicker is white (`text-on-dark`), not red: red on
+  ink is 2.33:1.
 - Light slides on warm off-white; title and divider slides on ink with white text.
-- Sizes are in `tokens.json` as Slides points at the default 16:9 page.
+- Sizes, weights, line heights, tracking, spacing and the card corner are in `tokens.json`, as
+  Slides points at the default 16:9 page.
 
 ## Data visualization
 
@@ -67,6 +83,17 @@ the right the source line on a data slide or "Extole confidential" on any other.
   series.
 - Legends use the client's words: "Refer a Neighbor", not `raf-landing-page`.
 - Label the axis in the deck font, and start a bar chart's axis at zero.
+- *(proposed)* **Target card**: one metric against its target, on an offset edge in the status
+  color.
+- *(proposed)* **Share bars**: a ranked share of a total, such as shares by CTA. Bars to scale in
+  ink, the one bar the slide is about in red; never a ramp of shades.
+
+### Status
+
+*(proposed)* A metric on or ahead of its target is marked `color.good`; behind it, `color.bad`;
+with no target, nothing. A status always shows its target, so color is never the only signal.
+Status marks are shapes: a tile's fill, a card's edge, a grade panel. They are never text, and they
+do not count as the slide's one red thing.
 
 ## Imagery
 
@@ -78,6 +105,8 @@ the right the source line on a data slide or "Extole confidential" on any other.
 
 Every text and background pair in `tokens.json` is measured by `scripts/check_tokens.py`. Body text
 needs 4.5:1, large numbers and kickers 3:1. Do not put red body text on the warm background.
+`color.good` is 3.78:1 on it, enough for a status mark and not for text; never put red text on
+`color.bad-fill` (4.30:1).
 
 ## Do and don't
 
