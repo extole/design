@@ -11,9 +11,9 @@ make a representative artifact that passes that channel's agreed design and tast
 
 ![One small shared core, and one system per channel, owned by its team](diagrams/family.png)
 
-- **The shared core** is the short list every channel starts from: the red, ink, backgrounds,
-  fonts, the confidential footer and the contrast floor. It lives in [`core/`](../../core/) and stays
-  small on purpose. The logo files and the voice are not in it yet.
+- **The shared core** is the short list every channel starts from: the red, ink, slate and
+  sky, backgrounds, fonts and two weights, the confidential footer and the contrast floor. It lives
+  in [`core/`](../../core/) and stays small on purpose. The logo files and the voice are not in it yet.
 - **A member** is one channel's system, owned by the team that owns the channel. It lives next to
   the work it styles: my.extole in `extole/showtime`, www.extole.com in `extole/extole-com`,
   docs.extole.com in `extole/product-docs`, consumer creatives in `extole/creative`. Decks have no
