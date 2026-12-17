@@ -7,7 +7,7 @@ description: Must be read before making or reviewing an Extole slide deck -- a c
 
 Read these three files first. They are the system; this skill is the order to apply it in.
 
-- `members/decks/tokens.json`: every color, font, size and footer text you may use.
+- `members/decks/tokens.json`: every color, font, weight, size, spacing and footer text you may use.
 - `members/decks/guidance.md`: the layouts, principles, do's and don'ts.
 - `members/decks/rubric.md`: how the deck will be judged.
 
