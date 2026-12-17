@@ -96,5 +96,5 @@ Seen in real decks, listed in the 2026-11-08 assessment:
 - Charts pasted as images with serif labels (Brightspeed deck).
 - Raw event names such as `account_menu` as chart legends (Subscription Growth pitch template).
 - Other clients' screenshots inside a reusable template (Subscription Growth pitch template).
-- Copying "the docs look": the docs site's monospace headings are the reader's fallback font, not
-  a brand font.
+- Copying "the docs look": the docs site's Space Mono headings belong to the docs homepage and are
+  not in the decks tokens.

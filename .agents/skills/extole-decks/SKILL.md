@@ -36,4 +36,4 @@ build the layouts from the tokens and say that no master was used.
 - Don't use a color, font or size that is not in `tokens.json`.
 - Don't paste another tool's chart as an image.
 - Don't put another client's screen, logo or numbers in the deck.
-- Don't copy the docs site's look; its monospace headings are a fallback font.
+- Don't copy the docs site's look; its Space Mono headings belong to the docs homepage, not to decks.
